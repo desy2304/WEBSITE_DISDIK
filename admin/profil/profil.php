@@ -232,6 +232,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['aksi']) && $_POST['ak
                 <span>SAKIP</span></a>
         </li>
 
+        <!-- Nav Item - Kelola Admin -->
+        <li class="nav-item">
+            <a class="nav-link" href="../kelola_admin/kelola_admin.php">
+                <i class="fas fa-fw fa-user-shield"></i>
+                <span>Kelola Admin</span></a>
+        </li>
+
         <hr class="sidebar-divider d-none d-md-block">
         <div class="text-center d-none d-md-inline">
             <button class="rounded-circle border-0" id="sidebarToggle"></button>
@@ -514,7 +521,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['aksi']) && $_POST['ak
             <div class="modal-body">Apakah Anda yakin ingin keluar dari sistem?</div>
             <div class="modal-footer">
                 <button class="btn btn-secondary" type="button" data-dismiss="modal">Batal</button>
-                <a class="btn btn-primary" href="../login/logout.php">Logout</a>
+                <a class="btn btn-primary" style="color: white;" href="../login/logout.php">Logout</a>
             </div>
         </div>
     </div>

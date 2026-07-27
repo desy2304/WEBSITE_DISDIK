@@ -247,6 +247,13 @@ function formatTanggalIndo($tgl, $bulanIndo) {
                 <span>SAKIP</span>
             </a>
         </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="../kelola_admin/kelola_admin.php">
+                <i class="fas fa-fw fa-user-shield"></i>
+                <span>Kelola Admin</span>
+            </a>
+        </li>
     </ul>
 
     <div id="content-wrapper" class="d-flex flex-column">
@@ -647,7 +654,7 @@ function formatTanggalIndo($tgl, $bulanIndo) {
             <div class="modal-body">Apakah Anda yakin ingin keluar dari sistem?</div>
             <div class="modal-footer">
                 <button class="btn btn-secondary" type="button" data-dismiss="modal">Batal</button>
-                <a class="btn btn-primary" href="../login/login.php">Logout</a>
+                <a class="btn btn-primary" style="color: white;" href="../login/login.php">Logout</a>
             </div>
         </div>
     </div>
