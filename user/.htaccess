@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteBase /DINAS/user/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^berita/([a-zA-Z0-9-]+)/?$ index.php?page=detail_berita&slug=$1 [L,QSA]
+RewriteRule ^berita/?$ index.php?page=berita [L,QSA]
