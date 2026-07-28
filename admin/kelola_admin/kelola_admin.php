@@ -6,6 +6,11 @@ if (!isset($_SESSION['user'])) {
     exit();
 }
 
+if ($_SESSION['user']['role'] != 'superadmin') {
+    header("Location: ../index.php");
+    exit();
+}
+
 include __DIR__ . '/../koneksi.php';
 
 $adminIdSaya = (int)($_SESSION['user']['id'] ?? 0);

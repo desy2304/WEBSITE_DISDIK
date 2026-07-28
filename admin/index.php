@@ -287,11 +287,15 @@ if ($r = mysqli_query($koneksi, $sqlPengaduanTerbaru)) {
             </li>
 
             <!-- Nav Item - Kelola Admin -->
+            <?php if ($_SESSION['user']['role'] == 'superadmin') : ?>
+            <!-- Nav Item - Kelola Admin -->
             <li class="nav-item">
                 <a class="nav-link" href="kelola_admin/kelola_admin.php">
                     <i class="fas fa-fw fa-user-shield"></i>
-                    <span>Kelola Admin</span></a>
+                    <span>Kelola Admin</span>
+                </a>
             </li>
+            <?php endif; ?>
 
             <hr class="sidebar-divider d-none d-md-block">
             <div class="text-center d-none d-md-inline">

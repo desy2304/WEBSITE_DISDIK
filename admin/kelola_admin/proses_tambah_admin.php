@@ -7,9 +7,8 @@ if (!isset($_SESSION['user'])) {
     exit();
 }
 
-if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    header("Location: kelola_admin.php");
-    exit;
+if ($_SESSION['user']['role'] != 'superadmin') {
+    die("Akses ditolak.");
 }
 
 $nama        = trim($_POST['nama'] ?? '');
